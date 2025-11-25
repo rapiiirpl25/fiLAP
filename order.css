@@ -1,0 +1,315 @@
+/* order.css */
+
+/* 1. Layout Utama */
+body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    background-color: #0d6efd; /* Background Biru */
+    color: #212529;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.main-content {
+    flex: 1;
+    padding: 2rem 1rem;
+    background-color: #0d6efd; /* Background Biru */
+    display: flex;
+    justify-content: center;
+}
+
+.order-page-container {
+    width: 100%;
+    max-width: 600px; /* Batasi lebar agar fokus */
+    margin: 0 auto;
+}
+
+/* 3. Container Putih (Form) */
+.order-container {
+    background-color: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+    padding: 2rem;
+}
+
+/* 4. Bagian-bagian Form */
+.order-section {
+    margin-bottom: 1.5rem;
+    border-bottom: 1px solid #f0f0f0;
+    padding-bottom: 1.5rem;
+}
+.order-container form > section:last-of-type {
+    margin-bottom: 0;
+    border-bottom: none;
+    padding-bottom: 0;
+}
+
+.order-section h3 {
+    font-size: 1.1rem;
+    margin-top: 0;
+    margin-bottom: 1rem;
+    color: #333;
+}
+
+/* Alamat & Info Penerima */
+.order-address {
+    background-color: #f8f9fa;
+    padding: 1.2rem;
+    border-radius: 8px;
+    border: 1px solid #eee;
+}
+
+/* [BARU] Style Nama & Telepon */
+.receiver-info {
+    font-size: 1rem;
+    margin-bottom: 5px;
+    color: #333;
+}
+.receiver-info strong {
+    font-weight: 700;
+}
+
+.address-text {
+    margin: 0 0 1rem 0; 
+    line-height: 1.5;
+    color: #555;
+    font-size: 0.95rem;
+}
+
+.btn-ubah-alamat {
+    display: inline-block;
+    padding: 6px 12px;
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: #0d6efd; 
+    background-color: transparent;
+    border: 1px solid #0d6efd; 
+    border-radius: 5px;
+    text-decoration: none;
+    transition: all 0.2s ease;
+}
+.btn-ubah-alamat:hover {
+    background-color: #0d6efd;
+    color: #ffffff;
+}
+
+/* Ringkasan Produk */
+.order-product-summary {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+.order-product-summary img {
+    width: 80px;
+    height: 80px;
+    object-fit: cover;
+    border-radius: 8px;
+    border: 1px solid #eee;
+}
+.order-product-summary .product-info {
+    flex: 1;
+}
+.order-product-summary .product-info h4 {
+    margin: 0 0 4px 0;
+    font-size: 1.1rem;
+    color: #333;
+}
+.order-product-summary .product-info .price {
+    margin: 0;
+    font-size: 1.2rem;
+    font-weight: 700;
+    color: #0d6efd;
+}
+
+/* Metode Pembayaran */
+.payment-method select {
+    width: 100%;
+    padding: 12px;
+    font-size: 1rem;
+    border-radius: 8px;
+    border: 1px solid #ced4da;
+    background-color: #fff;
+    cursor: pointer;
+}
+.payment-method select:focus {
+    border-color: #0d6efd;
+    outline: none;
+}
+
+/* Tombol Beli */
+.btn-buy-now {
+    width: 100%;
+    padding: 14px;
+    font-size: 1.1rem;
+    font-weight: 700;
+    color: #ffffff;
+    background-color: #0d6efd; 
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.2s;
+    margin-top: 1rem;
+    box-shadow: 0 4px 10px rgba(13, 110, 253, 0.3);
+}
+.btn-buy-now:hover {
+    background-color: #0b5ed7;
+    transform: translateY(-2px);
+}
+
+/* 5. Navbar & Footer (Disalin agar mandiri) */
+.navbar {
+    background-color: #0d6efd;
+    padding: 12px 0;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    border-bottom: 1px solid rgba(255,255,255,0.1);
+}
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 1rem;
+}
+.nav-inner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.brand {
+    font-weight: 800;
+    font-size: 24px;
+    color: #ffffff;
+}
+.menu ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+.menu-item {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    padding: 8px 12px;
+    border-radius: 8px;
+    text-decoration: none;
+    color: #ffffff;
+    background: transparent;
+    border: 1px solid transparent;
+    cursor: pointer;
+    font-size: 0.95rem;
+    transition: background-color .15s ease;
+}
+.menu-item:hover {
+    background-color: rgba(255, 255, 255, 0.15);
+    border-color: rgba(255,255,255,0.3);
+}
+.badge {
+    background: #dc3545;
+    color: #fff;
+    font-size: 11px;
+    font-weight: 600;
+    border-radius: 99px;
+    padding: 2px 6px;
+}
+
+.footer {
+    background-color: #0d6efd;
+    color: #ffffff;
+    padding: 24px 0;
+    text-align: center;
+    border-top: 1px solid rgba(255,255,255,0.1);
+}
+.footer-links {
+    list-style: none;
+    padding: 0;
+    margin: 0 0 12px;
+    display: flex;
+    justify-content: center;
+    gap: 24px;
+    flex-wrap: wrap;
+}
+.footer-links a {
+    color: #ffffff;
+    text-decoration: none;
+    transition: opacity 0.2s;
+}
+.footer-links a:hover {
+    opacity: 0.7;
+    text-decoration: underline;
+}
+.footer small { color: #ffffff; }
+
+
+/* --- DARK MODE STYLES --- */
+[data-theme="dark"] body,
+[data-theme="dark"] .main-content,
+[data-theme="dark"] .navbar,
+[data-theme="dark"] .footer {
+    background-color: #00245e; 
+    color: #00245e90;
+}
+
+[data-theme="dark"] .page-header h1 {
+    color: #ffffff;
+}
+
+[data-theme="dark"] .order-container {
+    background-color: #ffffff; /* Container Gelap */
+    border: 1px solid #00245e;
+}
+
+[data-theme="dark"] .order-section {
+    border-bottom-color: rgba(255, 255, 255, 0.1);
+}
+
+[data-theme="dark"] .order-section h3,
+[data-theme="dark"] .order-product-summary .product-info h4 {
+    color: #00245e
+}
+
+[data-theme="dark"] .order-address {
+    background-color: #ffffff;
+    border-color: #00245e;
+}
+[data-theme="dark"] .receiver-info {
+    color: #00245e;
+}
+[data-theme="dark"] .address-text {
+    color: #00245e;
+}
+
+[data-theme="dark"] .btn-ubah-alamat {
+    background-color: #00245e;
+    color: #ffffff;
+    border-color: #ffffff;
+}
+[data-theme="dark"] .btn-ubah-alamat:hover {
+    background-color: #00245e90;
+    color: #00245e;
+}
+
+[data-theme="dark"] .order-product-summary .price {
+    color: #00245e;
+}
+
+[data-theme="dark"] .payment-method select {
+    background-color: #00245e;
+    border-color: #00245e;
+    color: #fff;
+}
+
+[data-theme="dark"] .order-product-summary img {
+    border-color: #00245e;
+}
+
+[data-theme="dark"] .btn-buy-now {
+    background-color: #00245e;
+    border: 1px solid #00245e;
+}
+[data-theme="dark"] .btn-buy-now:hover {
+    background-color: #00245e90;
+}

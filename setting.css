@@ -1,0 +1,344 @@
+/* setting.css */
+
+/* 1. Layout Utama */
+body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    background-color: #0d6efd; /* Background Biru */
+    color: #212529;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.main-content {
+    flex: 1;
+    padding: 2rem 1rem;
+    background-color: #0d6efd; /* Background Biru */
+    display: flex;
+    justify-content: center; /* Menengahkan wrapper */
+}
+
+/* 2. Style Header & Navbar (Disalin dari beranda.css agar mandiri) */
+.navbar {
+    background-color: #0d6efd;
+    padding: 12px 0;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    border-bottom: 1px solid rgba(255,255,255,0.1); /* Garis tipis pemisah */
+}
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 1rem;
+}
+.nav-inner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.brand {
+    font-weight: 800;
+    font-size: 24px;
+    color: #ffffff;
+}
+.menu ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+.menu-item {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    padding: 8px 12px;
+    border-radius: 8px;
+    text-decoration: none;
+    color: #ffffff;
+    background: transparent;
+    border: 1px solid transparent;
+    cursor: pointer;
+    font-size: 0.95rem;
+    transition: background-color .15s ease;
+}
+.menu-item:hover {
+    background-color: rgba(255, 255, 255, 0.15);
+    border-color: rgba(255,255,255,0.3);
+}
+.badge {
+    background: #dc3545;
+    color: #fff;
+    font-size: 11px;
+    font-weight: 600;
+    border-radius: 99px;
+    padding: 2px 6px;
+}
+
+/* 3. Settings Area */
+.settings-wrapper {
+    width: 100%;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.settings-wrapper h1 {
+    margin-bottom: 1.5rem;
+    font-size: 2rem;
+    color: #ffffff; /* Judul putih agar kontras dengan background biru */
+    text-align: center;
+}
+
+/* Container Putih (Card) */
+.settings-container {
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+    overflow: hidden;
+    padding: 10px 0;
+}
+
+/* Setting Items */
+.setting-item,
+.setting-item-link {
+    display: flex;
+    margin: 0 20px;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1.2rem 0;
+    border-bottom: 1px solid #eee;
+    transition: background-color 0.2s;
+}
+
+.setting-item:last-child {
+    border-bottom: none;
+}
+
+.setting-item-link {
+    text-decoration: none;
+    color: inherit;
+    cursor: pointer;
+}
+
+.setting-item-link:hover {
+    background-color: #f8f9fa;
+    border-radius: 8px;
+    padding-left: 10px;
+    padding-right: 10px;
+    margin: 0 10px;
+}
+
+/* Setting Label */
+.setting-label {
+    display: flex;
+    flex-direction: column;
+    gap: 0.25rem;
+}
+
+.setting-label strong {
+    font-size: 1.1rem;
+    color: #000000;
+}
+
+.setting-label span {
+    font-size: 0.9rem;
+    color: #000000;
+}
+
+/* Setting Controls */
+.setting-control {
+    display: flex;
+    align-items: center;
+}
+
+/* Language Select */
+#language-select {
+    padding: 0.5rem 1rem;
+    border: 1px solid #0d6efd;
+    border-radius: 6px;
+    font-size: 1rem;
+    background-color: #0d6efd;
+    cursor: pointer;
+    transition: border-color 0.2s;
+    color: #ffffff;
+}
+
+#language-select:focus {
+    outline: none;
+    box-shadow: 0 0 0 2px rgba(13, 110, 253, 0.25);
+}
+
+/* Theme Switch Toggle */
+.theme-switch {
+    position: relative;
+    display: inline-block;
+    width: 50px;
+    height: 26px;
+}
+
+.theme-switch input {
+    opacity: 0;
+    width: 0;
+    height: 0;
+}
+
+.slider {
+    position: absolute;
+    cursor: pointer;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: #0d6efd;
+    transition: 0.4s;
+}
+
+.slider:before {
+    position: absolute;
+    content: "";
+    height: 20px;
+    width: 20px;
+    left: 3px;
+    bottom: 3px;
+    background-color: white;
+    transition: 0.4s;
+}
+
+input:checked + .slider {
+    background-color: #00245e;
+}
+
+input:checked + .slider:before {
+    transform: translateX(24px);
+}
+
+.slider.round {
+    border-radius: 34px;
+}
+
+.slider.round:before {
+    border-radius: 50%;
+}
+
+/* --- DARK MODE STYLES --- */
+[data-theme="dark"] body,
+[data-theme="dark"] .main-content,
+[data-theme="dark"] .navbar,
+[data-theme="dark"] .footer {
+    background-color: #00245e; /* Biru Gelap untuk Background */
+    color: #e0e0e0;
+}
+
+[data-theme="dark"] .settings-container {
+    /* Card Pengaturan di Dark Mode */
+    background-color: #ffffff; /* Sedikit lebih terang dari background */
+    border-color: #00245e;
+}
+
+[data-theme="dark"] .settings-wrapper h1 {
+    color: #ffffff;
+}
+
+[data-theme="dark"] .setting-item {
+    border-color: rgba(255, 255, 255, 0.1);
+}
+
+[data-theme="dark"] .setting-label strong {
+    color: #00245e;
+}
+
+[data-theme="dark"] .setting-label span {
+    color: #b0b0b0;
+}
+
+[data-theme="dark"] #language-select {
+    background-color: #00245e;
+    color: white;
+    border-color: #00245e;
+}
+
+[data-theme="dark"] .setting-item-link:hover {
+    background-color: rgba(255, 255, 255, 0.05);
+}
+
+[data-theme="dark"] .slider {
+    position: absolute;
+    cursor: pointer;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: #00245e;
+    transition: 0.4s;
+}
+
+
+/* Responsive */
+@media (max-width: 768px) {
+    .settings-wrapper {
+        padding: 0;
+    }
+
+    .setting-item,
+    .setting-item-link {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 1rem;
+    }
+
+    .setting-control {
+        width: 100%;
+        justify-content: flex-end;
+    }
+
+    #language-select {
+        width: 100%;
+    }
+}
+
+/* --- GAYA TOMBOL KEMBALI (NAVIGASI) --- */
+
+/* Container untuk mensejajarkan Tombol & Judul */
+.page-header {
+    display: flex;
+    align-items: center;
+    gap: 15px; /* Jarak antara tombol dan teks h1 */
+    margin-bottom: 0.3rem;
+}
+
+/* Desain Tombol Bulat */
+.btn-back {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    background-color: white;
+    border-radius: 50%; /* Membuatnya bulat */
+    color: #00245e;
+    text-decoration: none;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1); /* Bayangan halus */
+    font-size: 1.2rem;
+    transition: all 0.2s ease;
+    border: 1px solid #eee;
+}
+
+.btn-back:hover {
+    transform: translateX(-3px); /* Efek gerak sedikit ke kiri saat hover */
+    background-color: #f8f9fae3;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.15);
+}
+
+/* Dark Mode untuk Tombol Kembali */
+[data-theme="dark"] .btn-back {
+    background-color: #ffffff; /* Sesuaikan dengan tema gelap header */
+    color: #00245e;
+    border-color: #00245e;
+}
+
+[data-theme="dark"] .btn-back:hover {
+    background-color: #f8f9fae3;
+}

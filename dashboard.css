@@ -1,0 +1,328 @@
+/* dashboard.css */
+body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    display: flex;
+    background-color: #00245e; /* Latar belakang utama biru gelap */
+}
+
+/* Sidebar */
+.sidebar {
+    width: 250px;
+    background-color: #00245e; /* Biru Gelap */
+    color: #ffffff; /* Teks Putih */
+    height: 100vh;
+    position: fixed;
+    padding: 20px;
+    box-sizing: border-box;
+    border-right: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.brand {
+        font-weight: 800;
+        font-size: 24px;
+        color: #ffffff;
+        margin-left: 30px;
+    }
+
+.admin-info { 
+    margin-bottom: 20px; 
+    border-bottom: 1px solid rgba(255, 255, 255, 0.2); 
+    padding-bottom: 10px; 
+    color: #e0e0e0;
+}
+
+.sidebar nav a {
+    display: block;
+    color: #ffffff; /* Teks menu agak abu terang */
+    text-decoration: none;
+    padding: 12px;
+    margin-bottom: 5px;
+    border-radius: 6px;
+    transition: background 0.2s;
+}
+
+.sidebar nav a:hover { 
+    background-color: #f8f9f925; /* Biru Terang saat aktif/hover */
+    color: #ffffff; 
+    font-weight: 600;
+}
+
+.sidebar nav a.logout { 
+    background-color: #dc3545; 
+    margin-top: 20px; 
+    text-align: center; 
+    color: white;
+}
+.sidebar nav a.logout:hover {
+    background-color: #bb2d3b;
+}
+
+/* Content */
+.admin-content {
+    margin-left: 250px;
+    padding: 30px;
+    width: 100%;
+    
+    /* --- PERUBAHAN DI SINI --- */
+    background-color: #00245e; /* Latar belakang konten jadi Biru Gelap */
+    /* ------------------------ */
+    
+    min-height: 100vh;
+    color: #ffffff; /* Teks putih agar terbaca */
+}
+
+/* Judul Section */
+h2 { 
+    border-bottom: 2px solid rgba(255, 255, 255, 0.3); 
+    padding-bottom: 10px; 
+    margin-bottom: 20px; 
+    color: #ffffff; /* Judul Putih */
+}
+
+.divider { 
+    margin: 40px 0; 
+    border: 0; 
+    border-top: 1px solid rgba(255, 255, 255, 0.3); 
+}
+
+/* Tables */
+.table-responsive { 
+    overflow-x: auto; 
+    background: #ffffff; /* Tabel tetap putih agar data terbaca */
+    border-radius: 12px;
+    padding: 5px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+table { 
+    width: 100%; 
+    border-collapse: collapse; 
+    background: #fff; 
+    color: #333; /* Teks dalam tabel hitam */
+}
+
+th, td { 
+    padding: 15px; 
+    text-align: left; 
+    border-bottom: 1px solid #eee; 
+}
+
+th { 
+    background-color: #00245e; /* Header tabel biru gelap */
+    color: white; 
+}
+
+/* Badges & Buttons */
+.badge { padding: 5px 10px; border-radius: 4px; font-size: 0.8rem; color: white; font-weight: bold; }
+.status-menunggu-pembayaran { background: #ffc107; color: #000; }
+.status-menunggu-verifikasi { background: #fd7e14; color: #fff; }
+.status-sedang-diproses { background: #17a2b8; }
+.status-dibatalkan { background: #dc3545; }
+.status-disetujui { background: #28a745; }
+
+.btn-action { 
+    padding: 6px 12px; 
+    text-decoration: none; 
+    border-radius: 4px; 
+    font-size: 0.85rem; 
+    color: white; 
+    margin-right: 5px; 
+    display: inline-block;
+}
+.confirm { background: #28a745; }
+.confirm:hover { background: #218838; }
+
+.cancel { background: #dc3545; }
+.cancel:hover { background: #c82333; }
+
+.btn-small { 
+    font-size: 0.85rem; 
+    color: #0d6efd; 
+    text-decoration: none; 
+    font-weight: 600;
+}
+.btn-small:hover { text-decoration: underline; }
+
+/* Grid Products */
+.grid-products { 
+    display: grid; 
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); 
+    gap: 20px; 
+}
+
+.admin-card { 
+    background: #fff; 
+    padding: 15px; 
+    border-radius: 12px; 
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1); 
+    display: flex; 
+    gap: 15px; 
+    align-items: center; 
+    color: #333; /* Teks kartu hitam */
+}
+
+.admin-card img { 
+    width: 70px; 
+    height: 70px; 
+    object-fit: cover; 
+    border-radius: 8px; 
+    border: 1px solid #eee;
+}
+
+.admin-card h4 { margin: 0 0 5px 0; font-size: 1rem; color: #00245e; }
+
+.btn-edit { 
+    display: inline-block; 
+    padding: 6px 12px; 
+    background: #ffc107; 
+    color: #000; 
+    text-decoration: none; 
+    border-radius: 4px; 
+    font-size: 0.8rem; 
+    margin-top: 8px; 
+    font-weight: 600;
+}
+.btn-edit:hover { background: #e0a800; }
+
+/* Responsif */
+@media (max-width: 768px) {
+    .sidebar { width: 70px; padding: 10px; text-align: center; }
+    .sidebar .brand, .sidebar .admin-info, .sidebar nav a span { display: none; }
+    .sidebar nav a { padding: 10px; font-size: 1.2rem; }
+    .admin-content { margin-left: 70px; }
+}
+
+/* --- TOGGLE SWITCH STYLE --- */
+.theme-switch {
+    position: relative;
+    display: inline-block;
+    width: 50px;
+    height: 26px;
+}
+
+.theme-switch input {
+    opacity: 0;
+    width: 0;
+    height: 0;
+}
+
+.slider {
+    position: absolute;
+    cursor: pointer;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: #00245e; /* Warna saat Light Mode (Off) */
+    transition: .0.1s;
+}
+
+.slider:before {
+    position: absolute;
+    content: "";
+    height: 20px;
+    width: 20px;
+    left: 3px;
+    bottom: 3px;
+    background-color: #ffffff;
+    transition: .4s;
+}
+
+/* Saat ON (Dark Mode) */
+body.dark-mode .sidebar {
+    width: 250px;
+    background-color: #0d6efd; /* Biru Gelap */
+    color: #000000; /* Teks Putih */
+    height: 100vh;
+    position: fixed;
+    padding: 20px;
+    box-sizing: border-box;
+    border-right: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+input:checked + .slider {
+    background-color: #0d6efd; /* Biru Terang saat aktif */
+}
+
+input:checked + .slider:before {
+    transform: translateX(24px);
+}
+
+.slider.round {
+    border-radius: 34px;
+}
+
+.slider.round:before {
+    border-radius: 50%;
+}
+
+
+/* --- DARK MODE ADMIN (THEME #00245e) --- */
+
+/* Default (Light Mode) -> Background #0d6efd (Biru Terang) */
+/* Dark Mode -> Background #00245e (Biru Gelap) */
+
+.dark-mode .brand {
+        font-weight: 800;
+        font-size: 24px;
+        color: #000000;
+        margin-left: 30px;
+    }
+
+.dark-mode .info {
+    color: #000000;
+}
+
+.dark-mode .sidebar nav a {
+    display: block;
+    color: #000000; /* Teks menu agak abu terang */
+    text-decoration: none;
+    padding: 12px;
+    margin-bottom: 5px;
+    border-radius: 6px;
+    transition: background 0.2s;
+}
+
+body.dark-mode {
+    background-color: #0d6efd !important; /* Ubah background utama */
+}
+
+body.dark-mode .admin-content {
+    background-color: #0d6efd !important; /* Ubah background konten */
+}
+
+/* Penyesuaian elemen lain di Dark Mode */
+body.dark-mode .table-responsive {
+    background-color: #ffffff; /* Tabel jadi agak gelap */
+    border: 1px solid #ffffff;
+}
+
+body.dark-mode table {
+    background-color: #ffffff; /* Tabel tetap putih */
+    color: #000000; /* Teks tabel jadi putih */
+}
+
+body.dark-mode th {
+    background-color: #0d6efd; /* Header tabel lebih gelap lagi */
+    color: #000000;
+}
+
+body.dark-mode td {
+    border-bottom: 1px solid #ffffff;
+}
+
+body.dark-mode .admin-card {
+    background-color: #ffffff;
+    color: #000000;
+    border: 1px solid #ffffff;
+}
+
+body.dark-mode .admin-card h4 {
+    color: #000000;
+}
+
+body.dark-mode h2 {
+    color: #000000;
+    border-bottom-color: rgba(255,255,255,0.2);
+}

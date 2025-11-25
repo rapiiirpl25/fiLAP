@@ -1,0 +1,111 @@
+/* formlogin.css */
+
+body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    /* Latar belakang Biru */
+    background-color: #0d6efd;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column; /* Menyusun Header, Main, Footer secara vertikal */
+}
+
+/* Wrapper utama untuk menengahkan kotak form */
+.form-container {
+    flex: 1; /* Mengisi ruang kosong antara header dan footer */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 2rem 1rem;
+}
+
+/* Kotak Putih Form */
+.form-box {
+    background: #ffffff; /* Warna Putih */
+    padding: 40px 30px;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+    width: 100%;
+    max-width: 350px;
+    text-align: center;
+}
+
+.form-header {
+    margin-bottom: 20px;
+}
+
+.brand-logo {
+    font-size: 28px;
+    font-weight: 800;
+    color: #0d6efd;
+    margin-bottom: 10px;
+}
+
+.form-box.hidden {
+    display: none;
+}
+
+h2 {
+    margin: 0 0 20px 0;
+    color: #333;
+}
+
+.input-group {
+    margin-bottom: 15px;
+    text-align: left;
+}
+
+.input-group label {
+    display: block;
+    margin-bottom: 5px;
+    font-size: 14px;
+    font-weight: 600;
+    color: #000000;
+}
+
+.input-group input {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #0d6efd;
+    border-radius: 6px;
+    font-size: 14px;
+    box-sizing: border-box; /* Penting agar padding tidak melebarkan input */
+}
+
+.input-group input:focus {
+    border-color: #0d6efd;
+    outline: none;
+}
+
+.btn {
+    width: 100%;
+    background: #0d6efd;
+    color: #fff;
+    padding: 12px;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+.btn:hover {
+    background: #0b5ed7;
+}
+
+.switch-form {
+    margin-top: 15px;
+    font-size: 14px;
+    color: #000000;
+}
+
+.switch-form a {
+    color: #0d6efd;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.switch-form a:hover {
+    text-decoration: underline;
+}
